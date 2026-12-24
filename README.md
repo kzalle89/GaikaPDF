@@ -1,10 +1,18 @@
 # GaikaPDF
 
+<img src="icon128.png" width="72" alt="GaikaPDF app icon">
+
 Free desktop PDF tools for Windows and macOS (Apple Silicon). Documents are processed locally; Microsoft Office is required for Office conversion.
 
 [Українська](https://kzalle89.github.io/GaikaPDF/) · [English](https://kzalle89.github.io/GaikaPDF/en/) · [Deutsch](https://kzalle89.github.io/GaikaPDF/de/) · [Français](https://kzalle89.github.io/GaikaPDF/fr/) · [Español](https://kzalle89.github.io/GaikaPDF/es/)
 
 [Download / Releases](https://github.com/kzalle89/GaikaPDF/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9N05D6JJRQTH) · [Privacy](https://kzalle89.github.io/GaikaPDF/privacy.html)
+
+## Screenshots — 1.0.12
+
+![GaikaPDF tools in English](assets/en-home.webp)
+
+![PDF Builder](assets/en-builder.webp)
 
 ## Guides
 - [Compress scanned PDF files offline](https://kzalle89.github.io/GaikaPDF/en/tools/compress-pdf/)
