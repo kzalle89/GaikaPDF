@@ -1,5 +1,17 @@
 # GaikaPDF
 
-[Завантажити для Windows або macOS](https://kzalle89.github.io/GaikaPDF/) · [Релізи](https://github.com/kzalle89/GaikaPDF/releases)
+Free desktop PDF tools for Windows and macOS (Apple Silicon). Documents are processed locally; Microsoft Office is required for Office conversion.
 
-17 інструментів для локальної обробки PDF. Для експорту з Office потрібен Microsoft Office. Версія macOS експериментальна.
+[Українська](https://kzalle89.github.io/GaikaPDF/) · [English](https://kzalle89.github.io/GaikaPDF/en/) · [Deutsch](https://kzalle89.github.io/GaikaPDF/de/) · [Français](https://kzalle89.github.io/GaikaPDF/fr/) · [Español](https://kzalle89.github.io/GaikaPDF/es/)
+
+[Download / Releases](https://github.com/kzalle89/GaikaPDF/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9N05D6JJRQTH) · [Privacy](https://kzalle89.github.io/GaikaPDF/privacy.html)
+
+## Guides
+- [Compress scanned PDF files offline](https://kzalle89.github.io/GaikaPDF/en/tools/compress-pdf/)
+- [Merge PDF, Word, Excel and photos into one PDF](https://kzalle89.github.io/GaikaPDF/en/tools/merge-pdf/)
+- [Make scanned PDFs searchable with OCR](https://kzalle89.github.io/GaikaPDF/en/tools/ocr-pdf/)
+- [Extract selected pages from PDF files](https://kzalle89.github.io/GaikaPDF/en/tools/extract-pdf-pages/)
+- [Turn document photos into scanned PDFs](https://kzalle89.github.io/GaikaPDF/en/tools/photo-to-scan/)
+- [Build and arrange PDFs with PDF Builder](https://kzalle89.github.io/GaikaPDF/en/tools/pdf-builder/)
+
+The public website links to official builds. Help pages do not upload files or run PDF processing in the browser. The desktop application performs processing on the device.
