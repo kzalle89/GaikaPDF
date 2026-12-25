@@ -2,7 +2,7 @@
 
 <img src="icon128.png" width="72" alt="GaikaPDF app icon">
 
-Free desktop PDF tools for Windows and macOS (Apple Silicon). Documents are processed locally; Microsoft Office is required for Office conversion.
+Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan compression, accelerated parallel OCR, and efficient multi-page processing. Documents are processed locally; Microsoft Office is required for Office conversion.
 
 [Українська](https://kzalle89.github.io/GaikaPDF/) · [English](https://kzalle89.github.io/GaikaPDF/en/) · [Deutsch](https://kzalle89.github.io/GaikaPDF/de/) · [Français](https://kzalle89.github.io/GaikaPDF/fr/) · [Español](https://kzalle89.github.io/GaikaPDF/es/)
 
