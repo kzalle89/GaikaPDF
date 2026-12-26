@@ -8,7 +8,7 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 
 [Download / Releases](https://github.com/kzalle89/GaikaPDF/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9N05D6JJRQTH) · [Privacy](https://kzalle89.github.io/GaikaPDF/privacy.html)
 
-## Screenshots — 1.0.12
+## Screenshots — 1.0.13
 
 ![GaikaPDF tools in English](assets/en-home.webp)
 
