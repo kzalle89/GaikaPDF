@@ -8,7 +8,18 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 
 [Download / Releases](https://github.com/kzalle89/GaikaPDF/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9N05D6JJRQTH) · [Privacy](https://kzalle89.github.io/GaikaPDF/privacy.html)
 
-## Screenshots — 1.0.14
+## 1.0.15 — direct downloads
+
+- Safer JPEG scan compression preserves page geometry; bounded batch processing makes better use of CPU cores and available memory.
+- The native scanner reuses its loaded models for subsequent page requests.
+- Automatic page orientation can run in parallel before scanning.
+- Previews are generated in the background without scrolling; unchanged page previews are reused.
+
+[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v1.0.15/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v1.0.15/GaikaPDF-M5.dmg) · [Release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v1.0.15)
+
+The Microsoft Store version may differ from the direct download version.
+
+## Screenshots — 1.0.15
 
 ![GaikaPDF tools in English](assets/en-home.webp)
 
