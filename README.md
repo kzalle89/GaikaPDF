@@ -8,16 +8,16 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 
 [Download / Releases](https://github.com/kzalle89/GaikaPDF/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9N05D6JJRQTH) · [Privacy](https://kzalle89.github.io/GaikaPDF/privacy.html)
 
-## 2.0.0 — direct downloads
+## 2.0.1 (Windows) / 2.0.0 (macOS) — direct downloads
 
 - Native Rust desktop application; no embedded browser in 2.0.0.
 - Batch PDF operations, parallel OCR, fast compression and document-photo scanning.
 - Live page preview, group reorder, cancelable background progress.
 - Windows direct EXE; Apple Silicon macOS 15+. The previous release remains available for macOS 14.
 
-[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.0/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.0/GaikaPDF-M5.dmg) · [Release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
+[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.1/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.0/GaikaPDF-M5.dmg) · [Release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
 
-The Microsoft Store version may differ from the direct download version.
+Windows 2.0.1 adds standalone auto-rotation, batch document scanning, 150 DPI/70% defaults, improved layer handling and file replacement confirmation. Windows 2.0.1 is a manual download with SHA-256; Mac and automatic updates remain on 2.0.0. The Microsoft Store version may differ from the direct download version.
 
 ## Screenshots — 2.0.0
 
@@ -30,6 +30,7 @@ The Microsoft Store version may differ from the direct download version.
 - [Merge PDF, Word, Excel and photos into one PDF](https://kzalle89.github.io/GaikaPDF/en/tools/merge-pdf/)
 - [Make scanned PDFs searchable with OCR](https://kzalle89.github.io/GaikaPDF/en/tools/ocr-pdf/)
 - [Extract selected pages from PDF files](https://kzalle89.github.io/GaikaPDF/en/tools/extract-pdf-pages/)
+- [Automatically rotate PDF pages](https://kzalle89.github.io/GaikaPDF/en/tools/auto-rotate-pdf/)
 - [Turn document photos into scanned PDFs](https://kzalle89.github.io/GaikaPDF/en/tools/photo-to-scan/)
 - [Build and arrange PDFs with PDF Builder](https://kzalle89.github.io/GaikaPDF/en/tools/pdf-builder/)
 
