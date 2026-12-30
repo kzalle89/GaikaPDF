@@ -12,6 +12,7 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 
 - Native Rust desktop application; no embedded browser in 2.0.0.
 - Batch PDF operations, parallel OCR, fast compression and document-photo scanning.
+- **GPU acceleration on Windows:** the scanning engine uses DirectML for document boundary detection on compatible graphics hardware, automatically tests CPU vs GPU performance, and falls back to CPU when needed.
 - Live page preview, group reorder, cancelable background progress.
 - Windows direct EXE; Apple Silicon macOS 15+. The previous release remains available for macOS 14.
 
