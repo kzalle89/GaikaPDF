@@ -16,7 +16,7 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 - Live page preview, group reorder, cancelable background progress.
 - Windows direct EXE; Apple Silicon macOS 15+. The previous release remains available for macOS 14.
 
-[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.1/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.0/GaikaPDF-M5.dmg) · [Release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
+[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.1/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.0/GaikaPDF-M5.dmg) · [Windows release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.1) · [Mac release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
 
 Windows 2.0.1 adds standalone auto-rotation, batch document scanning, 150 DPI/70% defaults, improved layer handling and file replacement confirmation. Windows 2.0.1 is a manual download with SHA-256; Mac and automatic updates remain on 2.0.0. The Microsoft Store version may differ from the direct download version.
 
@@ -25,6 +25,12 @@ Windows 2.0.1 adds standalone auto-rotation, batch document scanning, 150 DPI/70
 ![GaikaPDF tools in English](assets/en-home.webp)
 
 ![PDF Builder](assets/en-builder.webp)
+
+### From a document photo to a scan
+
+![Actual GaikaPDF 2.0.1 Windows document scanning: photo with detected corners on the left and the corrected document on the right](assets/scan-before-after.webp)
+
+The comparison uses a fictional sample document, processed in the real desktop app. No cloud upload is required.
 
 ## Guides
 - [Compress scanned PDF files offline](https://kzalle89.github.io/GaikaPDF/en/tools/compress-pdf/)
