@@ -12,13 +12,13 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 
 - Native Rust desktop application; no embedded browser in 2.0.0.
 - Batch PDF operations, parallel OCR, fast compression and document-photo scanning.
-- **GPU acceleration on Windows:** the scanning engine uses DirectML for document boundary detection on compatible graphics hardware, automatically tests CPU vs GPU performance, and falls back to CPU when needed.
+- **GPU acceleration on Windows:** compatible devices can accelerate document boundaries, perspective correction, whitening, orientation analysis and fast OCR (DirectML). Per-engine benchmarks select the fastest qualified route with manual choice and automatic CPU fallback. Mac uses CPU OCR and scanning.
 - Live page preview, group reorder, cancelable background progress.
 - Windows direct EXE; Apple Silicon macOS 15+. The previous release remains available for macOS 14.
 
-[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.1/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.0.0/GaikaPDF-M5.dmg) · [Windows release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.1) · [Mac release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
+[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.1.0/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.1.0/GaikaPDF-M5.dmg) · [Windows release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.1.0) · [Mac release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
 
-Windows 2.0.1 adds standalone auto-rotation, batch document scanning, 150 DPI/70% defaults, improved layer handling and file replacement confirmation. Windows 2.0.1 is a manual download with SHA-256; Mac and automatic updates remain on 2.0.0. The Microsoft Store version may differ from the direct download version.
+GaikaPDF 2.1.0 adds balanced memory usage, background document analysis, automatic/manual engine selection, GPU OCR for compatible Windows hardware, hidden OCR replacement, boundary snapping, interactive watermark placement and batch PDF processing. Both direct downloads support signed updates; Store availability can differ.
 
 ## Screenshots — 2.0.0
 
