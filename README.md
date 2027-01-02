@@ -8,7 +8,7 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 
 [Download / Releases](https://github.com/kzalle89/GaikaPDF/releases) · [Microsoft Store](https://apps.microsoft.com/detail/9N05D6JJRQTH) · [Privacy](https://kzalle89.github.io/GaikaPDF/privacy.html)
 
-## 2.0.1 (Windows) / 2.0.0 (macOS) — direct downloads
+## 2.1.1 (Windows and macOS) — direct downloads
 
 - Native Rust desktop application; no embedded browser in 2.0.0.
 - Batch PDF operations, parallel OCR, fast compression and document-photo scanning.
@@ -16,9 +16,9 @@ Free desktop PDF tools for Windows and macOS (Apple Silicon). Fast PDF and scan 
 - Live page preview, group reorder, cancelable background progress.
 - Windows direct EXE; Apple Silicon macOS 15+. The previous release remains available for macOS 14.
 
-[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.1.0/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.1.0/GaikaPDF-M5.dmg) · [Windows release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.1.0) · [Mac release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.0.0)
+[Windows EXE](https://github.com/kzalle89/GaikaPDF/releases/download/v2.1.1/GaikaPDF.exe) · [Mac DMG](https://github.com/kzalle89/GaikaPDF/releases/download/v2.1.1/GaikaPDF-M5.dmg) · [Windows release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.1.1) · [Mac release notes and checksums](https://github.com/kzalle89/GaikaPDF/releases/tag/v2.1.1)
 
-GaikaPDF 2.1.0 adds balanced memory usage, background document analysis, automatic/manual engine selection, GPU OCR for compatible Windows hardware, hidden OCR replacement, boundary snapping, interactive watermark placement and batch PDF processing. Both direct downloads support signed updates; Store availability can differ.
+GaikaPDF 2.1.0 adds balanced memory usage, background document analysis, automatic/manual engine selection, GPU OCR for compatible Windows hardware, hidden OCR replacement, boundary snapping, interactive watermark placement and batch PDF processing. GaikaPDF 2.1.1 updates PDF preview and rasterization, includes the new Studio icons, and improves GPU processing on compatible Windows hardware. The Mac version uses CPU for OCR and scanning; updates from 2.1.0 and 1.0.15 have been tested. Both direct downloads support signed updates; Store availability can differ.
 
 ## Screenshots — 2.0.0
 
